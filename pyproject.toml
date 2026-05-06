@@ -50,6 +50,7 @@ dependencies = [
 
 [project.scripts]
 strix = "strix.interface.main:main"
+strix-mcp = "strix.mcp.server:main"
 
 [project.optional-dependencies]
 vertex = ["google-cloud-aiplatform>=1.38"]
